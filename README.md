@@ -1,12 +1,17 @@
 # MHOA22-10-25
-# Nombre: **Medina Hernanez Oscar Adrian**
+# Nombre:
+Medina Hernanez Oscar Adrian
 
-# Grado y Grupo: **3-D**
+# Grado y Grupo:
+3-D
 
-# Profe: **Treviño Tapia Juan Ruben**
+# Profe:
+Treviño Tapia Juan Ruben
 
-# Fecha: **22/10/25**
+# Fecha:
+22/10/25
 
-# Asignatura: **Emplea Frameworks Para El Desarrollo de Software**
+# Asignatura:
+Emplea Frameworks Para El Desarrollo de Software
 
 # Foto:
