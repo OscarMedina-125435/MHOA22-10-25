@@ -15,3 +15,4 @@ Treviño Tapia Juan Ruben
 Emplea Frameworks Para El Desarrollo de Software
 
 # Foto:
+![MHOA (1)](https://github.com/user-attachments/assets/b293f166-2e0c-45e1-9648-9541779cc4cf)
